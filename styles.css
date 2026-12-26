@@ -130,6 +130,52 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
   padding: 22px;
 }
 .panel strong { display: block; margin-bottom: 8px; }
+.hero-photo {
+  margin: 0 0 18px;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #0b1428;
+}
+.hero-photo img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.hero-photo figcaption {
+  padding: 10px 14px 12px;
+  color: #d5def3;
+  font-size: 0.95rem;
+}
+.presenters {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+.presenter {
+  margin: 0;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 2px 4px rgba(25, 47, 85, 0.03);
+}
+.presenter img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 18%;
+}
+.presenter figcaption {
+  padding: 16px 18px 18px;
+  color: var(--text);
+}
+.presenter strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--ink);
+}
 .metric {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -189,7 +235,7 @@ footer .wrap {
 
 @media (max-width: 860px) {
   nav { display: none; }
-  .hero-grid, .grid, .roles { grid-template-columns: 1fr; }
+  .hero-grid, .grid, .roles, .presenters { grid-template-columns: 1fr; }
   .hero { padding: 48px 0 56px; }
   section { padding: 52px 0; }
 }

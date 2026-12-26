@@ -16,7 +16,7 @@
     />
     <meta property="og:type" content="website" />
     <link rel="icon" href="favicon.svg" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=presenters" />
   </head>
   <body>
     <a class="skip" href="#main">דילוג לתוכן</a>
@@ -28,6 +28,7 @@
         </a>
         <nav aria-label="ניווט בדף">
           <a href="#capabilities">יכולות</a>
+          <a href="#presenters">הצגה</a>
           <a href="#roles">תפקידים</a>
           <a href="#security">אבטחה</a>
           <a href="#limits">גבולות</a>
@@ -51,6 +52,15 @@
             </div>
           </div>
           <aside class="panel" aria-label="תקציר המוקד">
+            <figure class="hero-photo">
+              <img
+                src="images/presenters-hero.jpg"
+                width="1280"
+                height="720"
+                alt="מציגה ומציג עומדים מול מסך של מוקד שירות"
+              />
+              <figcaption>מציגה ומציג מדגימים את עבודת המוקד</figcaption>
+            </figure>
             <strong>עבודה יומית במוקד</strong>
             פתיחת קריאה, ניתוב לצוות, אישור מנהל, משימות, תגובה לפונה וסגירה עם
             פתרון מתועד.
@@ -114,6 +124,49 @@
                 בחישוב הרציף מרגע הפתיחה.
               </p>
             </article>
+            <article class="card">
+              <h3>מאגר ידע, API ו־MCP</h3>
+              <p>
+                מאמרים לצוות ולעובדים, מפתח API לקריאות ולמאגר, ושרת MCP
+                לחיבור סוכנים. עזרת AI פועלת ממודל מקומי או ממפתח.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="presenters">
+        <div class="wrap">
+          <h2>מציגים את המוקד</h2>
+          <p class="section-lead">
+            תמונות הדגמה של מציגה ומציג. הן אינן אנשי צוות אמיתיים, ואינן
+            פותחות גישה למוקד.
+          </p>
+          <div class="presenters">
+            <figure class="presenter">
+              <img
+                src="images/presenter-woman.jpg"
+                width="864"
+                height="1152"
+                alt="מציגה במשרד מציגה מסך של מוקד שירות"
+              />
+              <figcaption>
+                <strong>מציגה את פורטל העובדים</strong>
+                בקשת שירות, מעקב אישי ודירוג אחרי סגירה.
+              </figcaption>
+            </figure>
+            <figure class="presenter">
+              <img
+                src="images/presenter-man.jpg"
+                width="864"
+                height="1152"
+                alt="מציג במשרד מציג תרשים של תור הקריאות"
+              />
+              <figcaption>
+                <strong>מציג את תור הקריאות</strong>
+                טיפול, שיוך ועמידה ביעדי השירות.
+              </figcaption>
+            </figure>
           </div>
         </div>
       </section>
@@ -165,6 +218,7 @@
               <li>אפשר להפעיל אימות רב־שלבי עם קוד חד־פעמי, וכניסה ארגונית דרך OIDC כשהוגדר ספק זהות.</li>
               <li>רשומות, קבצים מצורפים וגיבויים מוצפנים במפתח מקומי של המוקד.</li>
               <li>אפשר לשלוח התראות לדואר ול־Teams כשהוגדרו שרת דואר או webhook.</li>
+              <li>אפשר להפעיל התראות דפדפן, מפתח API ושרת MCP. עזרת AI דורשת מודל מקומי או מפתח.</li>
               <li>חשבון ראשון נוצר בהתקנה. אין סיסמת מנהל קבועה בחבילה.</li>
               <li>גיבוי כולל את קובץ המפתח, ויש לאחסן אותו במקום מוגן.</li>
               <li>לרשת פנימית נדרשים HTTPS, תעודה מהימנה ואישור תשתיות לפני חשיפה לארגון.</li>
@@ -182,7 +236,8 @@
           </p>
           <div class="limits">
             <ul>
-              <li>SSO, דואר ו־Teams פועלים רק אחרי שמגדירים ספק זהות, שרת דואר או webhook.</li>
+              <li>SSO, דואר, Teams ו־AI פועלים רק אחרי שמגדירים ספק זהות, שרת דואר, webhook או מודל.</li>
+              <li>התראות הדפדפן מופיעות כשהמוקד פתוח בדפדפן. אין שירות דחיפה נפרד כשהחלון סגור.</li>
               <li>ההצפנה מגינה על הקבצים בדיסק. מי שמחזיק גם את מפתח המוקד יכול לפתוח אותם.</li>
               <li>אפשר לשמור מידע רגיש במוקד המוצפן. אין להדביק סיסמאות חיות בגוף הקריאה, כי הן עלולות לצאת בהתראה.</li>
               <li>המוקד שומר מטמון של הנתונים ומאפשר דפדוף בקריאות. הוא רץ על צומת SQLite אחד, בלי זמינות גבוהה.</li>
