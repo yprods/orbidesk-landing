@@ -216,6 +216,51 @@ section { padding: 72px 0; scroll-margin-top: 80px; }
 .limits ul, .note ul { margin: 0; padding-inline-start: 1.2em; }
 .limits li, .note li { margin-block: 8px; }
 
+.steps {
+  list-style: none;
+  counter-reset: step;
+  margin: 0 0 28px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+}
+.steps li {
+  counter-increment: step;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--blue);
+  border-radius: 14px;
+  padding: 16px;
+  color: var(--text);
+}
+.steps li::before {
+  content: counter(step);
+  color: var(--blue);
+  font-weight: 800;
+}
+.steps b { display: block; color: var(--ink); margin-bottom: 4px; }
+.band { background: #fff; border-block: 1px solid var(--line); }
+.mobile-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+  align-items: center;
+}
+.ticks { margin: 0 0 20px; padding: 0; list-style: none; display: grid; gap: 14px; color: var(--text); }
+.ticks b { color: var(--ink); }
+.phones { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.phones img {
+  width: 100%;
+  height: auto;
+  border-radius: 26px;
+  border: 6px solid var(--navy);
+}
+.phones img:last-child { margin-top: 36px; }
+.prose { max-width: 720px; }
+.prose h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
+.prose h2 { font-size: 1.25rem; margin-top: 28px; }
+
 footer {
   background: var(--navy);
   color: #c9d5ee;
@@ -235,7 +280,7 @@ footer .wrap {
 
 @media (max-width: 860px) {
   nav { display: none; }
-  .hero-grid, .grid, .roles, .presenters { grid-template-columns: 1fr; }
+  .hero-grid, .grid, .roles, .presenters, .steps, .mobile-grid { grid-template-columns: 1fr; }
   .hero { padding: 48px 0 56px; }
   section { padding: 52px 0; }
 }
