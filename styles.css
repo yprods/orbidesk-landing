@@ -284,3 +284,5 @@ footer .wrap {
   .hero { padding: 48px 0 56px; }
   section { padding: 52px 0; }
 }
+/* Keeps a linked section below the sticky header. */
+.prose [id] { scroll-margin-top: 100px; }
